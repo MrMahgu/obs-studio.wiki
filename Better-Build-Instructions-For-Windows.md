@@ -36,7 +36,7 @@ Alternatively the project can also be built on the command line:
 3. Change into build target directory via `cd build_x64\rundir\<Debug|Release|RelWithDebInfo|MinSizeRel>\bin\64bit\`
 3. Run the app via `obs64.exe`
 
-Complete `Release` configure and build and run example
+## Complete `Release` configure and build and run example
 ```
 cmake --preset windows-x64
 cmake --build --preset windows-x64 --config Release --parallel
