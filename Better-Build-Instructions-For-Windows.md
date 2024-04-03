@@ -34,7 +34,7 @@ Alternatively the project can also be built on the command line:
 3. Change into build target directory via `cd build_x64\rundir\<Debug|Release|RelWithDebInfo|MinSizeRel>\bin\64bit\`
 3. Run the app via `obs64.exe`
 
-## Complete `Release` configure and build and run example
+### Complete `Release` configure and build and run example
 ```
 cmake --preset windows-x64
 cmake --build --preset windows-x64 --config Release --parallel
@@ -51,7 +51,7 @@ Custom build options can be provided to CMake. You can either:
   * In the CMake GUI 
 * Override them in a CMake User Preset specified in your local CMakeUserPresets.json
 
-## OBS Build Options
+### OBS Build Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
@@ -60,13 +60,13 @@ Custom build options can be provided to CMake. You can either:
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
 
-## OBS Feature Options
+### OBS Feature Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ENABLE_PLUGINS | Enable building with plugins | `ON` | All |
 
-## OBS Module Options
+### OBS Module Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
@@ -90,7 +90,7 @@ Custom build options can be provided to CMake. You can either:
 | ENABLE_D3D12_HOOK | Enable capture hook for Direct3D 12-based games | `OFF` | Windows |
 | ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
 
-## Complete custom build options configure example
+### Complete custom build options configure example
 ```
 cmake --preset windows-x64 -DENABLE_DECKLINK:BOOL=OFF -DENABLE_AJA:BOOL=OFF -DENABLE_VIRTUALCAM:BOOL=OFF -DENABLE_SCRIPTING:BOOL=OFF -DENABLE_VLC:BOOL=OFF -DENABLE_QSV11:BOOL=OFF -DENABLE_WEBRTC:BOOL=OFF
 ```
