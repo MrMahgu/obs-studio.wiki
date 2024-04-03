@@ -61,15 +61,13 @@ Custom build options can be provided to CMake. You can either:
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
 | ENABLE_CCACHE | Enable compiler acceleration with ccache | `OFF` | All |
-| ENABLE_SPARKLE_UPDATER | Enable updater | `ON` | All |
-
 
 ### OBS Feature Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ENABLE_PLUGINS | Enable building with plugins | `ON` | All |
-| ENABLE_WHATSNEWS | Enable WhatsNew dialog | `ON` | All |
+| ENABLE_WHATSNEW | Enable WhatsNew dialog | `ON` | All |
 
 ### OBS Module Options
 
@@ -99,8 +97,6 @@ Custom build options can be provided to CMake. You can either:
 | ENABLE_VIRTUALCAM | Enable building support for OBS Virtual camera | `ON` | Windows |
 | ENABLE_QSV11 | Enable building support for QSV11 | `ON` | All |
 | ENABLE_WEBRTC | Enable building support for WebRTC | `ON` | All |
-| ENABLE_HVEC | Enable building support for HVEC encoders | `ON` | All |
-| ENABLE_NATIVE_NVENC | Use native NVENC implementation | `ON` | All |
 | ENABLE_COMPAT_UPDATES | Checks for capture compatibility data updates | `ON` | All |
 
 ### Complete custom build options configure example
