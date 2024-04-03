@@ -51,7 +51,7 @@ Custom build options can be provided to CMake. You can either:
   * In the CMake GUI 
 * Override them in a CMake User Preset specified in your local CMakeUserPresets.json
 
-### OBS Build Options
+## OBS Build Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
@@ -60,13 +60,13 @@ Custom build options can be provided to CMake. You can either:
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
 
-### OBS Feature Options
+## OBS Feature Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ENABLE_PLUGINS | Enable building with plugins | `ON` | All |
 
-### OBS Module Options
+## OBS Module Options
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
