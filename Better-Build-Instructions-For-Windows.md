@@ -95,7 +95,7 @@ Custom build options can be provided to CMake. You can either:
 
 ### Complete custom build options configure example
 ```
-cmake --preset windows-x64 -DENABLE_DECKLINK:BOOL=OFF -DENABLE_AJA:BOOL=OFF -DENABLE_VIRTUALCAM:BOOL=OFF -DENABLE_QSV11:BOOL=OFF
+cmake --preset windows-x64 -DENABLE_DECKLINK:BOOL=OFF -DENABLE_AJA:BOOL=OFF -DENABLE_QSV11:BOOL=OFF
 ```
 
 ## Install the Virtual Camera
