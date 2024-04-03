@@ -51,6 +51,45 @@ Custom build options can be provided to CMake. You can either:
   * In the CMake GUI 
 * Override them in a CMake User Preset specified in your local CMakeUserPresets.json
 
+### OBS Build Options
+
+| Variable  | Description | Default | OS  |
+|-----------|-------------|---------|-----|
+| ENABLE_UI | Enable building with UI (main OBS application) | `ON` | All |
+| ENABLE_SCRIPTING | Enable scripting functionality (Lua and/or Python) | `ON` | All |
+| OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
+| OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
+
+### OBS Feature Options
+
+| Variable  | Description | Default | OS  |
+|-----------|-------------|---------|-----|
+| ENABLE_PLUGINS | Enable building with plugins | `ON` | All |
+
+### OBS Module Options
+
+| Variable  | Description | Default | OS  |
+|-----------|-------------|---------|-----|
+| ENABLE_AJA | Enable building with AJA NTV2 support | `ON` | All |
+| ENABLE_COREAUDIO_ENCODER | Enable support for CoreAudio encoder | `ON` | Windows (cannot be disabled on macOS) |
+| ENABLE_DECKLINK | Enable building with Decklink support | `ON` | All |
+| VIRTUALCAM_GUID | Specify global unique identifier (GUID) for Virtual Camera Plugin | None | Windows |
+| ENABLE_BROWSER | Enable buidling Browser Source plugin | `ON` | All |
+| ENABLE_BROWSER_SHARED_TEXTURE | Enable building Browser Source plugin with shared texture support | `ON` | Windows and macOS |
+| ENABLE_BROWSER_PANELS | Enable building Browser source plugin with support for browser panels | `ON` | All |
+| ENABLE_FFMPEG_LOGGING | Enable more verbose logging for FFmpeg-based operations | `OFF` | All |
+| ENABLE_SPEEXDSP | Enable noise suppression using SpeexDSP | `ON` | All |
+| ENABLE_RNNOISE | Enable noise suppression using RNNoise | `ON` | All |
+| ENABLE_NVAFX | Enable noise supporession using NVidia Audio Effects SDK | `ON` | Windows |
+| ENABLE_LIBFDK | Enable building support for Fraunhofer AAC codec | `OFF` | All |
+| ENABLE_RTMPS | Enable support for TLS-based RTMP connections | `AUTO` | All |
+| ENABLE_VST | Enable VST plugin support | `ON` | All |
+| ENABLE_VST_BUNDLED_HEADERS | Enable building VST plugin with bundled headers | `ON` | All |
+| ENABLE_SERVICE_UPDATES | Enable automatic streaming service updates | `OFF` | All |
+| ENABLE_VLC | Enable support for VLC-based sources | `ON` | All |
+| ENABLE_D3D12_HOOK | Enable capture hook for Direct3D 12-based games | `OFF` | Windows |
+| ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
+
 ## Install the Virtual Camera
 
 If you want to use the Virtual Camera created by this build, you will have to run its install script and also remove the Virtual Camera from a standard OBS installation first:
