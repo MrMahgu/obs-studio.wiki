@@ -22,6 +22,7 @@
 ## Build obs-studio
 
 1. Open the Visual Studio solution file in the generated build directory (`build_x64\obs-studio.sln`)
+    1. Alternatively, open from command line `start build_x64\obs-studio.sln`
 2. Select the build configuration that you want to build (Debug, MinSizeRel, Release, RelWithDebInfo)
 3. Press `<Control>+<Shift>+<B>` to build the solution (Build -> Build Solution)
    1. Alternatively, press `<F5>` to build and run it (Debug -> Start Debugging)
