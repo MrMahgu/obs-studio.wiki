@@ -32,7 +32,7 @@ Alternatively the project can also be built on the command line:
 
 1. Make sure the current directory is set to the `obs-studio` source code directory (if you continued from "Configuring Build Project" above, you are already there)
 2. Run `cmake --build --preset windows-x64`
-   1. You can specify a build type `cmake --build --preset windows-x64 --config <Debug|Release|RelWithDebInfo|MinSizeRel>`
+   1. Set build type `cmake --build --preset windows-x64 --config <Debug|Release|RelWithDebInfo|MinSizeRel>`
 3. Change into build target directory via `cd build_x64\rundir\<Debug|Release|RelWithDebInfo|MinSizeRel>\bin\64bit\`
 3. Run the app via `obs64.exe`
 
