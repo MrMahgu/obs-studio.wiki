@@ -90,6 +90,11 @@ Custom build options can be provided to CMake. You can either:
 | ENABLE_D3D12_HOOK | Enable capture hook for Direct3D 12-based games | `OFF` | Windows |
 | ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
 
+## Complete custom build options configure example
+```
+cmake --preset windows-x64 -DENABLE_DECKLINK:BOOL=OFF -DENABLE_AJA:BOOL=OFF -DENABLE_VIRTUALCAM:BOOL=OFF -DENABLE_SCRIPTING:BOOL=OFF -DENABLE_VLC:BOOL=OFF -DENABLE_QSV11:BOOL=OFF -DENABLE_WEBRTC:BOOL=OFF
+```
+
 ## Install the Virtual Camera
 
 If you want to use the Virtual Camera created by this build, you will have to run its install script and also remove the Virtual Camera from a standard OBS installation first:
