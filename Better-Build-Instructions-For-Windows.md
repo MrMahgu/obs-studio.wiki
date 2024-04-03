@@ -90,7 +90,7 @@ Custom build options can be provided to CMake. You can either:
 | ENABLE_D3D12_HOOK | Enable capture hook for Direct3D 12-based games | `OFF` | Windows |
 | ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
 | ENABLE_VIRTUALCAM| Enable building support for OBS Virtual camera | `ON` | Windows |
-| ENABLE_QSV11| Enable building support for QSV11 | `ON` | Windows |
+| ENABLE_QSV11| Enable building support for QSV11 | `ON` | All |
 | ENABLE_WEBRTC| Enable building support for WebRTC | `ON` | All |
 
 ### Complete custom build options configure example
