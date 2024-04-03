@@ -26,7 +26,7 @@
 3. Press `<Control>+<Shift>+<B>` to build the solution (Build -> Build Solution)
    1. Alternatively, press `<F5>` to build and run it (Debug -> Start Debugging)
 
-Alternatively the project can also be built on the command line:
+Alternatively the project can also be built on the command line (cmd/powershell):
 
 1. Make sure the current directory is set to the `obs-studio` source code directory (if you continued from "Configuring Build Project" above, you are already there)
 2. Run `cmake --build --preset windows-x64`
