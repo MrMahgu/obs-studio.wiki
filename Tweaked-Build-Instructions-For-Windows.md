@@ -88,7 +88,7 @@ Custom build options can be provided to CMake. You can either:
 | ENABLE_NVAFX | Enable noise supporession using NVidia Audio Effects SDK | `ON` | Windows |
 | ENABLE_LIBFDK | Enable building support for Fraunhofer AAC codec | `OFF` | All |
 | ENABLE_RTMPS | Enable support for TLS-based RTMP connections | `AUTO` | All |
-| NABLE_SERVICE_UPDATES | Checks for service updates | `ON` | All |
+| ENABLE_SERVICE_UPDATES | Checks for service updates | `ON` | All |
 | ENABLE_VST | Enable VST plugin support | `ON` | All |
 | ENABLE_VST_BUNDLED_HEADERS | Enable building VST plugin with bundled headers | `ON` | All |
 | ENABLE_SERVICE_UPDATES | Enable automatic streaming service updates | `OFF` | All |
